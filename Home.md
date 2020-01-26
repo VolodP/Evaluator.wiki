@@ -32,5 +32,4 @@ JavaScript також має таку функцію. Це відкриває ш
 
 ![FotoVP](https://user-images.githubusercontent.com/58833154/73137435-a2c3cb00-4060-11ea-891b-a122d0276ce9.JPG)
 _ВП_
-![](https://user-images.githubusercontent.com/58833154/73137435-a2c3cb00-4060-11ea-891b-a122d0276ce9.JPG)
 
