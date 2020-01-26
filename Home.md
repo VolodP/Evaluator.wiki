@@ -27,6 +27,7 @@ JavaScript також має таку функцію. Це відкриває ш
 * Найпростіший зовнішній API
 * Який процес розробки, включаючи Issue, Pull request, Clone (GitHub), створення контейнера, Deploy (Docker)?
 * Системний дизайн "бух. системи".
+
 ![FotoVP](https://user-images.githubusercontent.com/58833154/73137435-a2c3cb00-4060-11ea-891b-a122d0276ce9.JPG)
-ВП
+_ВП_
 
